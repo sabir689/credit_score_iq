@@ -1,0 +1,21 @@
+@import "tailwindcss";
+@plugin "daisyui";
+body {
+  font-family: "Inter", sans-serif;
+}
+
+input,
+select {
+  font-size: 18px !important;
+}
+
+.input,
+.select {
+  border-color: #cfd5dc !important;
+}
+
+.input:focus,
+.select:focus {
+  outline: none !important;
+  box-shadow: none !important;
+}
